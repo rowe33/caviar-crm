@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { min-height: 100%; }
+body { @apply bg-bg text-ink font-sans antialiased; overflow-x: hidden; }
+* { scrollbar-width: thin; scrollbar-color: #3a3a3a transparent; }
+input[type="date"] { color-scheme: dark; }
